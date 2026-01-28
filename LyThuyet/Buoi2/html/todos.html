@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="bright" id="body">
+
+  <div class="app">
+    <h1>📝 Todo App</h1>
+
+    <!-- USER BAR (THÊM MỚI) -->
+    <div class="user-bar">
+      <select id="userSelect"></select>
+      <input id="newUserInput" placeholder="New user" />
+      <button class="btn" onclick="addUser()">+</button>
+    </div>
+
+    <div class="controls">
+      <input id="todoInput" placeholder="Nhập công việc..." />
+      <button class="btn primary" onclick="addTodo()">Add</button>
+      <button class="btn" onclick="toggleTheme()">🌗</button>
+    </div>
+
+    <ul id="todoList"></ul>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

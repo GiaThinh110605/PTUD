@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+
+.app {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+input {
+    padding: 8px;
+    margin: 4px;
+}
+
+button {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 8px;
+    margin-top: 6px;
+    border-radius: 6px;
+}

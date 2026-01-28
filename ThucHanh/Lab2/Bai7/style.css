@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.pomodoro {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+#time {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 15px;
+}

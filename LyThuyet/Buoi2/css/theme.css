@@ -1,0 +1,15 @@
+body.bright {
+    background: #f3f4f6;
+    color: #000;
+
+    --card-bg: #ffffff;
+    --item-bg: #f9fafb;
+}
+
+body.dark {
+    background: #111827;
+    color: #fff;
+
+    --card-bg: #1f2933;
+    --item-bg: #374151;
+}

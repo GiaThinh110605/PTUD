@@ -1,0 +1,45 @@
+<!-- 1) Cơ bản: Máy tính mini
+Yêu cầu
+Nhập 2 số, chọn phép toán (+ − × ÷), bấm “Tính”.
+Hiển thị kết quả + thông báo lỗi chia cho 0.
+Nâng cấp
+Cho phép nhập bằng phím Enter.
+Gợi ý dùng AI
+“Viết hàm validate input và xử lý chia cho 0 gọn nhất?” -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="bai1.css">
+</head>
+<body>
+    <h1>Calculator</h1>
+    <table id="caculator">
+        <tr>
+            <td>Số thứ 1</td>
+            <td>Phép toán</td>
+            <td>Số thứ 2</td>
+            <td>Tính</td>
+            <td>Kết quả</td>
+        </tr>
+        <tr>
+            <td><input type="number" id="num1" placeholder="Số thứ 1"></td>
+            <td>
+                <select id="operator">
+                    <option value="+">+</option>
+                    <option value="-">-</option>
+                    <option value="*">*</option>
+                    <option value="/">/</option>
+                </select>
+            </td>
+            <td><input type="number" id="num2" placeholder="Số thứ 2"></td>
+            <td><button onclick="caculate()">Tính</button></td>
+            <td><span id="result"></span></td></td>
+        </tr>
+    </table>
+    <script src="bai1.js"></script>
+</body>
+</html>

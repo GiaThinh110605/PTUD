@@ -1,0 +1,17 @@
+body.bright {
+    background: #f5f5f5;
+    color: #000;
+}
+
+body.bright .app {
+    background: white;
+}
+
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark .app {
+    background: #1e1e1e;
+}

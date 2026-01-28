@@ -1,0 +1,8 @@
+#caculator {
+    border: 1px solid black;
+}
+
+#result {
+    font-weight: bold;
+    color: blue;
+}
