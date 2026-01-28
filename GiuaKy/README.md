@@ -3,4 +3,3 @@
 - Chuyển tới đúng thư mục: cd my-react-app
 - Chạy dự án: npm run dev hoặc npm start
 - fix bug: npm install gulp -g
-- Format: Prettier – Code formatter
